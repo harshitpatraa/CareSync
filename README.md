@@ -148,6 +148,9 @@ The cough detection classifier uses Google YAMNet model. To enable it:
 * Privacy Lavender (#C9C5E8): Female privacy mode accent
 
 ***
+## License
+
+This project is licensed under the MIT License.
 
 
 
