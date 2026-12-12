@@ -1,5 +1,4 @@
-# CareSync Aarogya Jaal
-
+# CareSync
 **Offline First Multimodal AI Health Assistant for ASHA Workers in Rural India**
 
 ***
