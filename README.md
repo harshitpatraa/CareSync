@@ -2,8 +2,6 @@
 
 **Offline First Multimodal AI Health Assistant for ASHA Workers in Rural India**
 
-> Team Glucodes | AIC CureBay Hackathon, APOGEE 2026, BITS Pilani
-
 ***
 
 ## What is CareSync?
@@ -152,16 +150,6 @@ The cough detection classifier uses Google YAMNet model. To enable it:
 
 ***
 
-## Hackathon Context
 
-**Event**: AIC CureBay Hackathon at APOGEE 2026, BITS Pilani
 
-**Problem Statement**: Build an AI powered health assistant that works in areas with no internet connectivity, designed for frontline health workers (ASHA workers) in rural India.
 
-**Our Approach**: CareSync combines offline AI triage with Bluetooth mesh networking to create a swarm intelligence effect. When ASHA workers meet, their devices automatically share anonymized health data, enabling community level outbreak detection that no single worker could achieve alone.
-
-***
-
-## License
-
-This project was built for the AIC CureBay Hackathon at APOGEE 2026, BITS Pilani.
